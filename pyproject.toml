@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tts-local-ptbr"
+version = "1.0.0"
+description = "Aplicação local de Text-to-Speech (PT-BR) com Coqui XTTS-v2, otimizações lossless para textos longos em CPU e interface Gradio."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11,<3.14"
+authors = [{ name = "cristianribeiro64-web" }]
+dependencies = [
+    "coqui-tts>=0.29.0",
+    "gradio>=6.0.0",
+    "soundfile>=0.12.0",
+    "num2words>=0.5.14",
+    "numpy>=1.26.0",
+]
+
+[project.scripts]
+tts-ptbr = "tts_ptbr.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

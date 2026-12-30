@@ -1,0 +1,19 @@
+# Python recomendado: 3.12 (compatível com 3.11 a 3.13; não use 3.14+ devido a wheels compiladas).
+#
+# Passo 1 — Instale torch, torchaudio e torchcodec do índice oficial do PyTorch:
+#   CPU (evita baixar ~3.5 GB de bibliotecas CUDA):
+#     uv pip install --python .venv/bin/python torch torchaudio torchcodec --index-url https://download.pytorch.org/whl/cpu
+#   CUDA (GPU NVIDIA):
+#     uv pip install --python .venv/bin/python torch torchaudio torchcodec --index-url https://download.pytorch.org/whl/cu124
+#
+# Passo 2 — Instale as dependências abaixo a partir do PyPI padrão:
+#   uv pip install --python .venv/bin/python -r requirements.txt
+#
+# Passo 3 — Registre o pacote local em modo editável:
+#   uv pip install --python .venv/bin/python --no-build-isolation --no-deps -e .
+
+coqui-tts>=0.29.0
+gradio>=6.0.0
+soundfile>=0.12.0
+num2words>=0.5.14
+numpy>=1.26.0

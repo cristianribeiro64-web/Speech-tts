@@ -1,0 +1,46 @@
+# Ambientes virtuais Python
+.venv/
+venv*/
+env/
+
+# Caches e artefatos Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Segredos / variáveis locais / SO / IDEs
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Áudios de referência locais (mantém apenas estrutura e README)
+vozes_referencia/*
+!vozes_referencia/.gitkeep
+!vozes_referencia/README.md
+
+# Saídas geradas e cache de sentenças (mantém apenas .gitkeep)
+saidas/*
+!saidas/.gitkeep
+
+# Pesos de modelo e arquivos de áudio soltos
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.pth
+*.pt
+*.safetensors
+*.onnx
+
+# Diretório legado anterior à reorganização (pode ser removido após fechar processos antigos)
+tts-local-ptbr/
